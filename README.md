@@ -45,10 +45,6 @@
 ## 📊 GitHub stats
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zenyyys&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=zenyyys&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak" />
 </div>
 
