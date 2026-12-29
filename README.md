@@ -34,22 +34,18 @@
 ## 🚀 Projekty
 
 <div align="center">
-  <a href="https://github.com/zenyyys/STEPIDLER">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=zenyyys&repo=STEPIDLER&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" alt="STEPIDLER" />
-  </a>
-  <a href="https://github.com/zenyyys/voxora-tts">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=zenyyys&repo=voxora-tts&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" alt="voxora-tts" />
-  </a>
-</div>
 
-- **STEPIDLER** — projekt związany ze Steamem, gotowy do uruchomienia online
-- **Voxora Studio / voxora-tts** — TTS dla Twitch.tv
+| Projekt | Opis |
+| :--- | :--- |
+| [**STEPIDLER**](https://github.com/zenyyys/STEPIDLER) ![Stars](https://img.shields.io/github/stars/zenyyys/STEPIDLER?style=flat-square&color=a78bfa) | Projekt związany ze Steamem, gotowy do uruchomienia online |
+| [**voxora-tts**](https://github.com/zenyyys/voxora-tts) ![Stars](https://img.shields.io/github/stars/zenyyys/voxora-tts?style=flat-square&color=a78bfa) | Voxora Studio — TTS dla Twitch.tv |
+
+</div>
 
 ## 📊 GitHub stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zenyyys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zenyyys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
+  <img src="https://github-profile-trophy.vercel.app/?username=zenyyys&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
 </div>
 
 <div align="center">
