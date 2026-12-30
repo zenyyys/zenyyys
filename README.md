@@ -9,8 +9,8 @@
 <p>
   <a href="https://www.twitch.tv/thezenyx"><img src="https://img.shields.io/badge/Twitch-TheZenyx-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
   <a href="https://www.youtube.com/@HISTORIANAPATYKU"><img src="https://img.shields.io/badge/YouTube-Historia_na_patyku-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://github.com/zenyyys?tab=followers"><img src="https://img.shields.io/github/followers/zenyyys?label=Followers&style=for-the-badge&color=a78bfa&logo=github" alt="GitHub followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=zenyyys&style=for-the-badge&color=a78bfa&label=Profile+views" alt="Profile views" />
+  
+  
 </p>
 
 </div>
@@ -28,7 +28,7 @@
 ## 🛠️ Tech stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,python,cs,unity,git,github,vscode,windows&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,python,git,github,vscode,windows&theme=dark" alt="Tech stack" />
 </div>
 
 ## 🚀 Projekty
@@ -37,16 +37,16 @@
 
 | Projekt | Opis |
 | :--- | :--- |
-| [**timeline-rejtan**](https://github.com/zenyyys/timeline-rejtan) ![Stars](https://img.shields.io/github/stars/zenyyys/timeline-rejtan?style=flat-square&color=a78bfa) | Oś czasu klipów z kanału Rejtan2137 na Twitchu — **[zobacz na żywo](https://zenyyys.github.io/timeline-rejtan/)** |
+| [**timeline-rejtan**](https://github.com/zenyyys/timeline-rejtan) | Oś czasu klipów z kanału Rejtan2137 na Twitchu — **[zobacz na żywo](https://zenyyys.github.io/timeline-rejtan/)** |
 | [**STEPIDLER**](https://github.com/zenyyys/STEPIDLER) ![Stars](https://img.shields.io/github/stars/zenyyys/STEPIDLER?style=flat-square&color=a78bfa) | Projekt związany ze Steamem, gotowy do uruchomienia online |
-| [**voxora-tts**](https://github.com/zenyyys/voxora-tts) ![Stars](https://img.shields.io/github/stars/zenyyys/voxora-tts?style=flat-square&color=a78bfa) | Voxora Studio — TTS dla Twitch.tv |
+| [**voxora-tts**](https://github.com/zenyyys/voxora-tts) | Voxora Studio — TTS dla Twitch.tv |
 
 </div>
 
 ## 📊 GitHub stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=zenyyys&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak" />
+
 </div>
 
 <div align="center">
@@ -67,7 +67,7 @@
 
 <div align="center">
 
-**Fuck em. Build it anyway.** ⚡
+**Build it anyway.** ⚡
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer&animation=fadeIn" width="100%" alt="" />
 
